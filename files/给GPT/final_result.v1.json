@@ -1,0 +1,48 @@
+{
+ "run_id": "stageb-d1-20261229-1500",
+ "task_name": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+ "finished_at": "2026-12-29T14:21:32",
+ "guard_result_pass": true,
+ "guard_self_unregister": null,
+ "self_unregister_log": true,
+ "wait": {
+  "waited_seconds": 1.8,
+  "guard_result_found": true,
+  "task_gone": true
+ },
+ "conditions": {
+  "1_target_identity_check": true,
+  "2_deletion_action": true,
+  "3_post_object_set": true,
+  "4_integrity_check": true,
+  "5_task_cleanup": false,
+  "6_final_result_write": true,
+  "7_readback_hash": true,
+  "8_evidence_complete": true
+ },
+ "postcheck": {
+  "all_ok": true,
+  "group_zero": true,
+  "no_same_name": true,
+  "no_same_display": true,
+  "no_same_instanceid": true,
+  "task_gone": true,
+  "benchpilot_zero": true,
+  "profiles_equal": true
+ },
+ "canonical": {
+  "ok": true,
+  "count": 677,
+  "canonical_status": "OK",
+  "base_hash": "557d1dbc0de3d716c241041373defb3a40c89a19ed8253ada2cd1a5312b79ce9",
+  "filter_hash": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+  "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89",
+  "base_match": true,
+  "filter_match": true,
+  "full_match": true,
+  "collect_seconds": 7.8
+ },
+ "evidence_complete_files": true,
+ "run_acceptance": "FAIL",
+ "final_result_sha256": "5e0f4acf935509f196be5b5c537e582b9b447b7d1c2d3ac9fea8c30cf82a8a3f"
+}
