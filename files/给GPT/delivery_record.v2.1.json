@@ -1,0 +1,18 @@
+{
+ "reassessment": "D1-1500 evaluator v2.1 reassessment (per GPT建议66)",
+ "run_id": "stageb-d1-20261229-1500",
+ "task_name": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+ "created_at": "2026-12-29T14:44:59+0800",
+ "creator": "Lenovo",
+ "manifest_v2_1_file": "MANIFEST.v2.1.sha256",
+ "manifest_v2_1_sha256": "3cae1be51944128b6b886c215c871fb0bff7f8f70d1a96bef4dbf6d68788e16b",
+ "manifest_v2_1_files": 7,
+ "final_result_v2_1_sha256": "0ac3ba734fd982199079c1937cb03ddc99643c43f90a884b4f9f5405d6f0a431",
+ "final_result_v2_1_sidecar": "0ac3ba734fd982199079c1937cb03ddc99643c43f90a884b4f9f5405d6f0a431  final_result.v2.1.json",
+ "final_result_v1_sha256": "f65ac8924b561c25dce9337f52bfc09c084c315c5ed9f354ee849da53e97a11e",
+ "original_evidence_zip_sha256": "7b208c78f3effdca4f559a992f315cfa3071aa78743044d51645e5a0aa2ed67f",
+ "original_evidence_zip_bytes": 386890,
+ "original_v1_evidence_unmodified": true,
+ "no_rerun": true,
+ "note": "delivery_record.v2.1.json 不进入 MANIFEST.v2.1.sha256；原始 v1 证据与 ZIP 未修改；v2.1 结果待 GPT 终审"
+}
