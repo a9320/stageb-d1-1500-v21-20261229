@@ -1,0 +1,44 @@
+{
+ "run_id": "stageb-d1-20261229-1500",
+ "task_name": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+ "evaluator": "evaluator_v2_1.py",
+ "reassessment_at": "2026-12-29T14:44:41",
+ "purpose": "D1-1500 evaluator v2.1 (per GPT建议66) — independent re-derivation of conditions 1-5,8; no rerun",
+ "input_evidence_dir": "D:/desk-top/NVIDIA DGX Spark黑客松/ic27-tmp/g1a-20261229/evidence-stageb/d1/stageb-d1-20261229-1500",
+ "v1_manifest_sha256": "c32cdee4d36d336a14879779c2319bfbe48ac93985b5416501da9abb513f4ad9",
+ "v1_final_result_sha256": "f65ac8924b561c25dce9337f52bfc09c084c315c5ed9f354ee849da53e97a11e",
+ "v1_final_result_run_acceptance": "FAIL",
+ "v2_1_changes_vs_v2": [
+  "cond 8 strict: exactly 23 expected unique paths, every table line parseable, no dup/missing; external baselines KNOWN_V1_MANIFEST_SHA/KNOWN_V1_FINAL_SHA",
+  "cond 1: re-compare pre_delete_precheck.detail.actual vs expected_object (9 fields) + load_expected_object vs expected",
+  "cond 2: delete command template + name + guard sha consistency",
+  "cond 3: rebuild object set from post/post_snapshot.json (total/Name/DisplayName/InstanceID)",
+  "cond 4: recompute canonical from pre/baseline_snapshot.json & post/post_snapshot.json via phasea_lib; profiles from pre/profiles.json vs guard profiles_after",
+  "cond 5: event uniqueness + timing cross-checks (task start/guard started/log/result/unregister/end/postcheck)",
+  "tests: cover cond1 field mismatch, cond2 name/command, cond3 snapshot rebuild, cond4 snapshot/profile mismatch, cond5 same-PID cross-run timing/duplicate/missing events, cond8 manifest shrink/dup/missing/unparseable, v1-missing must fail"
+ ],
+ "conditions": {
+  "1_target_identity_check": true,
+  "2_deletion_action": true,
+  "3_post_object_set": true,
+  "4_integrity_check": true,
+  "5_task_cleanup": true,
+  "8_evidence_complete": true,
+  "6_final_result_write": true,
+  "7_readback_hash": true
+ },
+ "write_verification": {
+  "attempts": 2,
+  "final_file": "D:/desk-top/NVIDIA DGX Spark黑客松/ic27-tmp/g1a-20261229/evidence-stageb/d1/stageb-d1-20261229-1500-v2.1\\final_result.v2.1.json",
+  "sidecar_file": "D:/desk-top/NVIDIA DGX Spark黑客松/ic27-tmp/g1a-20261229/evidence-stageb/d1/stageb-d1-20261229-1500-v2.1\\final_result.v2.1.sha256",
+  "final_sha256": "0ac3ba734fd982199079c1937cb03ddc99643c43f90a884b4f9f5405d6f0a431",
+  "sidecar_sha256": "0ac3ba734fd982199079c1937cb03ddc99643c43f90a884b4f9f5405d6f0a431",
+  "sidecar_matches_file": true,
+  "readback_equals_final": true,
+  "run_acceptance": "PASS"
+ },
+ "inputs_unmodified": true,
+ "no_rerun": true,
+ "no_dummy_created": true,
+ "no_system_task_registered_or_started": true
+}
