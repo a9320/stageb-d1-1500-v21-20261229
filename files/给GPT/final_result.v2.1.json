@@ -1,0 +1,217 @@
+{
+ "run_id": "stageb-d1-20261229-1500",
+ "task_name": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+ "evaluator": "evaluator_v2_1.py",
+ "assessment_type": "reassessment_of_original_run_evidence_v2.1 (no rerun; original v1 evidence unmodified)",
+ "evaluated_at": "2026-12-29T14:44:41",
+ "based_on": {
+  "evidence_dir": "D:/desk-top/NVIDIA DGX Spark黑客松/ic27-tmp/g1a-20261229/evidence-stageb/d1/stageb-d1-20261229-1500",
+  "v1_manifest_sha256": "c32cdee4d36d336a14879779c2319bfbe48ac93985b5416501da9abb513f4ad9",
+  "v1_final_result_sha256": "f65ac8924b561c25dce9337f52bfc09c084c315c5ed9f354ee849da53e97a11e"
+ },
+ "v1_reference": {
+  "run_acceptance": "FAIL",
+  "note": "original v1 FAIL is permanently preserved (final_result.v1.json); not overwritten"
+ },
+ "conditions": {
+  "1_target_identity_check": true,
+  "2_deletion_action": true,
+  "3_post_object_set": true,
+  "4_integrity_check": true,
+  "5_task_cleanup": true,
+  "8_evidence_complete": true,
+  "6_final_result_write": true,
+  "7_readback_hash": true
+ },
+ "condition_details": {
+  "1": {
+   "field_eq": {
+    "name": true,
+    "display_name": true,
+    "instance_id": true,
+    "direction": true,
+    "action": true,
+    "enabled": true,
+    "profile": true,
+    "program": true,
+    "program_sha256": true
+   },
+   "load_eq": {
+    "name": true,
+    "display_name": true,
+    "instance_id": true,
+    "direction": true,
+    "action": true,
+    "enabled": true,
+    "profile": true,
+    "program": true,
+    "program_sha256": true
+   },
+   "anchor_ok": true,
+   "guard_system": true,
+   "guard_pass": true,
+   "precheck_overall_pass": true
+  },
+  "2": {
+   "delete_step_ok": true,
+   "name_ok": true,
+   "command": "Remove-NetFirewallRule -Name <expected GUID> -PolicyStore PersistentStore",
+   "command_matches_template": true,
+   "group_zero_probe": true,
+   "guard_sha_phase1": "41cc9af060be3f8c7dc20f096424f7ed32ab98276def986c4430efdc34eba3b0",
+   "guard_sha_task": "41cc9af060be3f8c7dc20f096424f7ed32ab98276def986c4430efdc34eba3b0",
+   "guard_sha_consistent": true
+  },
+  "3": {
+   "post_snapshot_rebuild": {
+    "total_rules": 677,
+    "same_name": 0,
+    "same_display": 0,
+    "same_instanceid": 0,
+    "has_group_field": false
+   },
+   "snap_ok": true,
+   "note": "canonical snapshot schema (7 fields) has no Group; group_count==0 from postcheck probes; snapshot rebuild covers total/Name/DisplayName/InstanceID"
+  },
+  "4": {
+   "baseline_recomputed": {
+    "count": 677,
+    "canonical_status": "OK",
+    "failure_count": 0,
+    "base_hash": "557d1dbc0de3d716c241041373defb3a40c89a19ed8253ada2cd1a5312b79ce9",
+    "filter_hash": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+    "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+   },
+   "post_recomputed": {
+    "count": 677,
+    "canonical_status": "OK",
+    "failure_count": 0,
+    "base_hash": "557d1dbc0de3d716c241041373defb3a40c89a19ed8253ada2cd1a5312b79ce9",
+    "filter_hash": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+    "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+   },
+   "profiles_equal": true,
+   "error": null,
+   "baseline_ok": true,
+   "post_ok": true,
+   "post_equals_baseline": true,
+   "profiles_pre": [
+    {
+     "Name": "Domain",
+     "Enabled": 1,
+     "DefaultInboundAction": 0,
+     "DefaultOutboundAction": 0
+    },
+    {
+     "Name": "Private",
+     "Enabled": 0,
+     "DefaultInboundAction": 0,
+     "DefaultOutboundAction": 0
+    },
+    {
+     "Name": "Public",
+     "Enabled": 0,
+     "DefaultInboundAction": 0,
+     "DefaultOutboundAction": 0
+    }
+   ],
+   "profiles_post_source": "guard_result.post_delete_checks.detail.profiles_after",
+   "profiles_note": "pre/profiles.json vs guard_result.post_delete_checks.detail.profiles_after (raw post profiles)",
+   "postcheck_summary_consistent": true
+  },
+  "5": {
+   "event_counts": {
+    "guard_start": 1,
+    "guard_result_written": 1,
+    "self_unregister": 1,
+    "guard_end": 1
+   },
+   "unique_events": true,
+   "guard_log_pid": "12432",
+   "guard_result_pid": 12432,
+   "pid_match": true,
+   "identity_match": true,
+   "log_order_ok": true,
+   "guard_end_line": "guard_end result=PASS self_unregister=SUCCESS",
+   "timing_checks": {
+    "task_start_le_guard_start": true,
+    "task_start_le_guard_started": true,
+    "guard_ended_ge_result_written": true,
+    "guard_started_le_log_start": true,
+    "log_start_le_result_written": true,
+    "result_written_le_unregister": true,
+    "unregister_le_guard_end": true,
+    "guard_ended_le_guard_end": true,
+    "guard_end_le_postcheck": true
+   },
+   "timing_ok": true,
+   "times": {
+    "task_start": "2026-12-29 14:21:07.613000",
+    "guard_started": "2026-12-29 14:21:08.259000",
+    "log_start": "2026-12-29 14:21:08.278000",
+    "result_written": "2026-12-29 14:21:15.114000",
+    "self_unregister": "2026-12-29 14:21:17.051000",
+    "guard_ended": "2026-12-29 14:21:15.114000",
+    "guard_end": "2026-12-29 14:21:17.055000",
+    "postcheck": "2026-12-29 14:21:32"
+   },
+   "task_gone": true,
+   "benchpilot_zero": true
+  },
+  "8": {
+   "manifest_all_ok": true,
+   "required_files_present": true,
+   "v1_original_fail_preserved": true,
+   "manifest_checks": {
+    "rows": 23,
+    "unique_paths": true,
+    "duplicates": [],
+    "path_set_matches_expected": true,
+    "missing_paths": [],
+    "extra_paths": [],
+    "unparsed_lines": [],
+    "missing_files": [],
+    "mismatch": [],
+    "companion_matches_manifest": true,
+    "manifest_sha_matches_known_v1": true,
+    "v1_final_matches_known": true
+   }
+  }
+ },
+ "run_consistency": {
+  "precheck_run_id": "stageb-d1-20261229-1500",
+  "phase1_run_id": "stageb-d1-20261229-1500",
+  "task_run_id": "stageb-d1-20261229-1500",
+  "guard_run_id": "stageb-d1-20261229-1500",
+  "v1_final_run_id": "stageb-d1-20261229-1500",
+  "task_name_phase1": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+  "task_name_task": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+  "task_name_guard": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+  "task_name_v1": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+  "run_ids_match": true,
+  "task_names_match": true
+ },
+ "manifest_verification": {
+  "expected_count": 23,
+  "manifest_exists": true,
+  "companion_exists": true,
+  "manifest_sha256": "c32cdee4d36d336a14879779c2319bfbe48ac93985b5416501da9abb513f4ad9",
+  "manifest_sha_matches_known_v1": true,
+  "companion_sha256": "c32cdee4d36d336a14879779c2319bfbe48ac93985b5416501da9abb513f4ad9",
+  "companion_matches_manifest": true,
+  "rows": 23,
+  "unparsed_lines": [],
+  "unique_paths": true,
+  "duplicates": [],
+  "path_set_matches_expected": true,
+  "missing_paths": [],
+  "extra_paths": [],
+  "missing_files": [],
+  "mismatch": [],
+  "v1_final_sha256": "f65ac8924b561c25dce9337f52bfc09c084c315c5ed9f354ee849da53e97a11e",
+  "v1_final_matches_known": true,
+  "all_ok": true
+ },
+ "run_acceptance": "PASS",
+ "status_note": "v2.1 reassessment result; final D1 run acceptance is PENDING independent review (GPT)"
+}
